@@ -1,6 +1,24 @@
 # Meridian Ready-Mix: Concrete Strength Prediction
 
+<img width="387" height="516" alt="image" src="https://github.com/user-attachments/assets/0fb4cf8f-3990-451c-8ae8-22e90275818b" />
+
+
+
+ 
+# Meridian Ready-Mix: Concrete Strength Prediction
+
 Supervised regression case study that predicts 28-day compressive strength from a concrete mix recipe alone, then uses the model to recommend a cheaper mix that still meets a target strength.
+
+## Table of Contents
+- [Problem](#problem)
+- [Data](#data)
+- [Approach](#approach)
+- [Results](#results)
+- [Recommendation](#recommendation)
+- [Limitations](#limitations)
+- [How to Run](#how-to-run)
+- [Project Structure](#project-structure)
+- [Next Steps](#next-steps)
 
 ## Problem
 
